@@ -319,6 +319,38 @@
     "J10_G80": {
       "res_casa": 1,
       "res_fora": 3
+    },
+    "J11_G81": {
+      "res_casa": 2,
+      "res_fora": 0
+    },
+    "J11_G82": {
+      "res_casa": 1,
+      "res_fora": 1
+    },
+    "J11_G83": {
+      "res_casa": 0,
+      "res_fora": 0
+    },
+    "J11_G84": {
+      "res_casa": 0,
+      "res_fora": 0
+    },
+    "J11_G85": {
+      "res_casa": 3,
+      "res_fora": 0
+    },
+    "J11_G86": {
+      "res_casa": 0,
+      "res_fora": 0
+    },
+    "J11_G87": {
+      "res_casa": 0,
+      "res_fora": 3
+    },
+    "J11_G88": {
+      "res_casa": 0,
+      "res_fora": 3
     }
   },
   "palpites": {
