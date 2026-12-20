@@ -385,36 +385,36 @@
       "res_fora": 2
     },
     "J13_G97": {
-      "res_casa": null,
-      "res_fora": null
+      "res_casa": 1,
+      "res_fora": 2
     },
     "J13_G98": {
-      "res_casa": null,
-      "res_fora": null
+      "res_casa": 1,
+      "res_fora": 0
     },
     "J13_G99": {
-      "res_casa": null,
-      "res_fora": null
+      "res_casa": 4,
+      "res_fora": 0
     },
     "J13_G100": {
-      "res_casa": null,
-      "res_fora": null
+      "res_casa": 0,
+      "res_fora": 0
     },
     "J13_G101": {
-      "res_casa": null,
-      "res_fora": null
+      "res_casa": 2,
+      "res_fora": 5
     },
     "J13_G102": {
-      "res_casa": null,
-      "res_fora": null
+      "res_casa": 1,
+      "res_fora": 2
     },
     "J13_G103": {
-      "res_casa": null,
-      "res_fora": null
+      "res_casa": 3,
+      "res_fora": 1
     },
     "J13_G104": {
-      "res_casa": null,
-      "res_fora": null
+      "res_casa": 1,
+      "res_fora": 2
     }
   },
   "palpites": {
