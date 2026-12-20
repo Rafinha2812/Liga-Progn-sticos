@@ -383,6 +383,38 @@
     "J12_G96": {
       "res_casa": 2,
       "res_fora": 2
+    },
+    "J13_G97": {
+      "res_casa": null,
+      "res_fora": null
+    },
+    "J13_G98": {
+      "res_casa": null,
+      "res_fora": null
+    },
+    "J13_G99": {
+      "res_casa": null,
+      "res_fora": null
+    },
+    "J13_G100": {
+      "res_casa": null,
+      "res_fora": null
+    },
+    "J13_G101": {
+      "res_casa": null,
+      "res_fora": null
+    },
+    "J13_G102": {
+      "res_casa": null,
+      "res_fora": null
+    },
+    "J13_G103": {
+      "res_casa": null,
+      "res_fora": null
+    },
+    "J13_G104": {
+      "res_casa": null,
+      "res_fora": null
     }
   },
   "palpites": {
